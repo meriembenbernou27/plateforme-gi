@@ -1,0 +1,17 @@
+# Thème de base de Streamlit. Il doit s'accorder au thème CSS de la
+# plateforme (src/pgi/utils/theme.py), sans quoi les éléments que Streamlit
+# dessine lui-même — curseurs, cases, bordures — détonnent.
+[theme]
+base = "light"
+primaryColor = "#123a7a"
+backgroundColor = "#f6f9fc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0f1f3d"
+font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false

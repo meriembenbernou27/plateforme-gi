@@ -1,0 +1,74 @@
+{
+  "tableau": [
+    {
+      "Architecture": "EfficientNet-B0",
+      "Famille": "convolutif",
+      "Paramètres (M)": 4.0,
+      "Époques effectuées": 12,
+      "Meilleure époque": 11,
+      "Exactitude (test)": 0.9167,
+      "F1 macro (test)": 0.8203,
+      "F1 pondéré (test)": 0.9184,
+      "F1 macro (validation)": 0.7963,
+      "Durée totale (min)": 19.4
+    },
+    {
+      "Architecture": "ConvNeXt-Tiny",
+      "Famille": "convolutif moderne",
+      "Paramètres (M)": 27.8,
+      "Époques effectuées": 12,
+      "Meilleure époque": 10,
+      "Exactitude (test)": 0.9155,
+      "F1 macro (test)": 0.8051,
+      "F1 pondéré (test)": 0.9168,
+      "F1 macro (validation)": 0.7614,
+      "Durée totale (min)": 83.0
+    },
+    {
+      "Architecture": "ResNet-50",
+      "Famille": "convolutif",
+      "Paramètres (M)": 23.5,
+      "Époques effectuées": 12,
+      "Meilleure époque": 11,
+      "Exactitude (test)": 0.8997,
+      "F1 macro (test)": 0.7801,
+      "F1 pondéré (test)": 0.9037,
+      "F1 macro (validation)": 0.7844,
+      "Durée totale (min)": 41.6
+    },
+    {
+      "Architecture": "DenseNet-121",
+      "Famille": "convolutif",
+      "Paramètres (M)": 7.0,
+      "Époques effectuées": 12,
+      "Meilleure époque": 11,
+      "Exactitude (test)": 0.9117,
+      "F1 macro (test)": 0.7768,
+      "F1 pondéré (test)": 0.9136,
+      "F1 macro (validation)": 0.7819,
+      "Durée totale (min)": 37.2
+    }
+  ],
+  "justification": "EfficientNet-B0 est retenue : F1 macro de 0.8203 sur le jeu de test, soit +0.0152 devant ConvNeXt-Tiny. Le classement se fait sur le F1 macro et non sur l'exactitude, car les classes sont très déséquilibrées.",
+  "meilleur": "efficientnet_b0",
+  "classes": [
+    "barretts",
+    "barretts-short-segment",
+    "bbps-0-1",
+    "bbps-2-3",
+    "cecum",
+    "dyed-lifted-polyps",
+    "dyed-resection-margins",
+    "esophagitis-a",
+    "esophagitis-b-d",
+    "impacted-stool",
+    "polyps",
+    "pylorus",
+    "retroflex-rectum",
+    "retroflex-stomach",
+    "ulcerative-colitis-grade-1",
+    "ulcerative-colitis-grade-2",
+    "ulcerative-colitis-grade-3",
+    "z-line"
+  ]
+}

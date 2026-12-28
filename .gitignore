@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+donnees/brut/
+donnees/cache_api/*
+!donnees/cache_api/.gitkeep
+resultats/figures/*
+!resultats/figures/.gitkeep
+.DS_Store
