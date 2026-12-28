@@ -178,7 +178,7 @@ st.dataframe(
             {
                 "Segment": info["nom"],
                 "Épithélium": info["epithelium"],
-                "pH luminal": info["ph"],
+                "pH luminal": info["ph_lumiere"],
                 "Atteintes couvertes": ", ".join(info["pathologies"]),
             }
             for info in TUBE_DIGESTIF.values()
