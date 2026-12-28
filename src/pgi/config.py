@@ -21,6 +21,13 @@ DONNEES_BRUT = DOSSIER_DONNEES / "brut"
 DONNEES_TRAITE = DOSSIER_DONNEES / "traite"
 DOSSIER_MODELES = DOSSIER_DONNEES / "modeles"
 
+#: Le classement des architectures, écrit par l'entraînement et lu par
+#: l'interface. Le nom est défini ici, et nulle part ailleurs : quand il
+#: vivait aux deux bouts, l'interface a cherché « comparaison.json » tandis
+#: que l'entraînement écrivait « comparaison_modeles.json », et la page
+#: affichait un tiret sans rien signaler.
+FICHIER_COMPARAISON = DOSSIER_MODELES / "comparaison_modeles.json"
+
 DOSSIER_RESULTATS = RACINE / "resultats"
 FIGURES = DOSSIER_RESULTATS / "figures"
 TABLEAUX = DOSSIER_RESULTATS / "tableaux"

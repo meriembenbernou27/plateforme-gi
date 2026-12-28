@@ -14,6 +14,7 @@ import streamlit as st
 
 from pgi.config import (
     AVERTISSEMENT,
+    FICHIER_COMPARAISON,
     DOSSIER_MODELES,
     TUBE_DIGESTIF,
     peripherique_torch,
@@ -137,7 +138,7 @@ modeles = (
     if DOSSIER_MODELES.exists()
     else []
 )
-comparaison = DOSSIER_MODELES / "comparaison.json"
+comparaison = FICHIER_COMPARAISON
 choisi = "—"
 if comparaison.exists():
     try:

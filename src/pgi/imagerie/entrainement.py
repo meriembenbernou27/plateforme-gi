@@ -15,6 +15,7 @@ import torch.nn as nn
 from torch.utils.data import DataLoader
 
 from pgi.config import (
+    FICHIER_COMPARAISON,
     DOSSIER_MODELES,
     GRAINE,
     NB_TRAVAILLEURS,
@@ -331,7 +332,7 @@ def comparer(
 
 
 def enregistrer_comparaison(comparaison: dict[str, Any]) -> Path:
-    chemin = DOSSIER_MODELES / "comparaison_modeles.json"
+    chemin = FICHIER_COMPARAISON
     charge = {
         "tableau": comparaison["tableau"].to_dict(orient="records"),
         "justification": comparaison["justification"],

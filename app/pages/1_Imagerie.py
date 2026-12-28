@@ -12,7 +12,7 @@ sys.path.insert(0, str(RACINE / "src"))
 import pandas as pd
 import streamlit as st
 
-from pgi.config import AVERTISSEMENT, DOSSIER_MODELES, FIGURES
+from pgi.config import AVERTISSEMENT, DOSSIER_MODELES, FICHIER_COMPARAISON, FIGURES
 from pgi.utils.theme import appliquer_theme, heros
 
 st.set_page_config(page_title="Imagerie — Plateforme GI", page_icon="🔬",
@@ -138,7 +138,7 @@ with onglets[0]:
 # --------------------------------------------------------------------------
 
 with onglets[1]:
-    comparaison = DOSSIER_MODELES / "comparaison_modeles.json"
+    comparaison = FICHIER_COMPARAISON
     if not comparaison.exists():
         st.info("Aucune comparaison enregistrée.")
     else:
